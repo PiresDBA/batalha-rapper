@@ -1,0 +1,6 @@
+{
+  "name": "Cypha Arena",
+  "description": "Arena interativa de batalhas de rap e beatbox em 5 rounds com 4 juízes lendários, palcos animados pelo mundo, carreira musical, estúdio de disco e streaming interno.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
